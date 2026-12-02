@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: bestchickendz
+    env: static
+    buildCommand: echo ok
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /*
+        destination: https://best-chicken.onrender.com/*
